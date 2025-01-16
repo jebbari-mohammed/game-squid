@@ -1,6 +1,4 @@
-function name(params) {
-  
-}function cutFirst(str){
+function cutFirst(str){
   str = str.slice(2)
   return str
 }
@@ -22,7 +20,9 @@ function keepLast(str){
   return str
 }
 function keepFirstLast(str){
+  if (str.length===2){
+    return keepFirst(str)
+  }
   str = keepFirst(str) + keepLast(str)
   return str
 }
-
