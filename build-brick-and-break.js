@@ -27,5 +27,9 @@ export function build(numbersofbreaks){
     });
   }
   export function destroy(){
+    let divs = document.getElementsByTagName("div")
+    if (divs.length !== 0){
+divs[divs.length-1].remove()
+    }
     
   }
