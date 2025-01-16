@@ -15,9 +15,9 @@ try {
         }
 
     }
-    if (arr.length === 0) {
-        return
-    }
+    if (arr.length !== 0) {
+        
+    
     let splited = arr.split('\n')
     
     for (let i = 0; i<splited.length;i++){
@@ -38,6 +38,7 @@ try {
     if (splited.length!==0){
         writeFile('vip.txt', splited)
     }
+}
     
 } catch (err) {
     console.error(err);
