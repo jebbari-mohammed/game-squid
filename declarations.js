@@ -1,5 +1,6 @@
 const escapeStr = `\\` + `\`` + `/` + `"` + `'`
 const arr = [4,"2"]
+Object.freeze(arr)
 const obj = {
   str : "jebbari",
   num : 7,
@@ -16,3 +17,4 @@ const nested = {
 }
 Object.freeze(nested)
 Object.freeze(nested.obj)
+Object.freeze(nested.arr)
