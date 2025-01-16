@@ -10,9 +10,9 @@ try {
     for (const file of files) {
         str = path + "/" + file
         let text = await readFile(str, { encoding: 'utf8' })
-        console.log(text[21]);
+        console.log(text);
         
-        if (text[14] === "y"&&( text[21] === "d"|| text[21] === "\"")) {
+        if (text[14] === "y") {
             arr += file + "\n"
         }
 
@@ -36,7 +36,7 @@ try {
     splited.sort()
     // console.log(splited);
     
-    for (let i = 1; i<splited.length;i++){
+    for (let i = 1; i<splited.length-1;i++){
         splited[i] = i + ". " + splited[i]
     }
     
