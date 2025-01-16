@@ -9,8 +9,7 @@ export function build(numbersofbreaks){
       let div = document.createElement("div")
       div.id = "brick-" + i
       if (i%3===2){
-        div.classList.add("foundation")
-        div.foundation = true
+        div.dataset.foundation = true
       }
       
         document.body.appendChild(div)
@@ -20,7 +19,7 @@ export function build(numbersofbreaks){
   export function repair(...ids){
     ids.forEach(id => {
         let div = document.getElementById(id)
-        if (div.foundation){
+        if (div.dataset.foundation){
             div.dataset.repaired = "in progress"
         } else{
             div.dataset.repaired = "true"
