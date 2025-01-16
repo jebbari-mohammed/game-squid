@@ -4,6 +4,7 @@ import { writeFile } from 'node:fs/promises';
 let path = process.argv[2]
 let str = ""
 let arr = ""
+
 try {
     const files = await readdir(path);
     for (const file of files) {
@@ -13,6 +14,9 @@ try {
             arr += file + "\n"
         }
 
+    }
+    if (arr.length === 0) {
+        return
     }
     let splited = arr.split('\n')
     
