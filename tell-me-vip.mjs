@@ -40,6 +40,8 @@ try {
     
         writeFile('vip.txt', splited)
     
+} else {
+    writeFile('vip.txt', "")
 }
     
 } catch (err) {
