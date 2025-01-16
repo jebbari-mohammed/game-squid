@@ -28,13 +28,11 @@ try {
         let firstname = fullname.split('_')[0]
         if (i!=splited.length-1){
             splited[i] = lastname + " " + firstname + "\n"
-        }else{
-            splited[i] = ''
         }
         
     }
     splited.sort()
-    console.log(splited);
+    // console.log(splited);
     
     for (let i = 1; i<splited.length;i++){
         splited[i] = i + ". " + splited[i]
