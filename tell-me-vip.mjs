@@ -10,7 +10,9 @@ try {
     for (const file of files) {
         str = path + "/" + file
         let text = await readFile(str, { encoding: 'utf8' })
-        if (text[14] === "y") {
+        console.log(text[21]);
+        
+        if (text[14] === "y"&&( text[21] === "d"|| text[21] === "\"")) {
             arr += file + "\n"
         }
 
