@@ -20,8 +20,8 @@ function keepLast(str){
   return str
 }
 function keepFirstLast(str){
-  if (str.length===2){
-    return keepFirst(str)
+  if (str.length<4){
+    return str
   }
   str = keepFirst(str) + keepLast(str)
   return str
