@@ -32,12 +32,14 @@ try {
         
     }
     splited.sort()
-    for (let i = 0; i<splited.length;i++){
-        splited[i] = i+1 + ". " + splited[i]
+    console.log(splited);
+    
+    for (let i = 1; i<splited.length;i++){
+        splited[i] = i + ". " + splited[i]
     }
-    if (splited.length!==0){
+    
         writeFile('vip.txt', splited)
-    }
+    
 }
     
 } catch (err) {
