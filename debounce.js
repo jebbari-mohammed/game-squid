@@ -11,6 +11,7 @@ function opDebounce(func, delay , option = {}){
   if (option.leading === true){
     func(...arg)
     opDebounce.leading = false
+    return
   }
   return function(...arg){
     setTimeout(()=>{
