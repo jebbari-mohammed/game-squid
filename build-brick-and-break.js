@@ -9,7 +9,7 @@ export function build(numbersofbreaks){
       let div = document.createElement("div")
       div.dataset.id = "brick-" + i
       if (i%3===2){
-        div.dataset.foundation = "true"
+        div.dataset.foundation = true
       }
       
         document.body.appendChild(div)
