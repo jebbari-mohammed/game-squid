@@ -8,6 +8,7 @@ export function build(numbersofbreaks){
     }
     let div = document.createElement("div")
     div.dataset.id = "brick-" + i
+    div.dataset.foundation("true")
       document.body.appendChild(div)
     i++
 }, 100);
