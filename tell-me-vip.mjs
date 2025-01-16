@@ -28,6 +28,8 @@ try {
         let firstname = fullname.split('_')[0]
         if (i!=splited.length-1){
             splited[i] = lastname + " " + firstname + "\n"
+        }else{
+            splited[i] = ''
         }
         
     }
