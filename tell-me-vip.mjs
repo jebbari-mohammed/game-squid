@@ -31,7 +31,10 @@ try {
     for (let i = 0; i<splited.length;i++){
         splited[i] = i+1 + ". " + splited[i]
     }
-    writeFile('vip.txt', splited)
+    if (splited.length!==0){
+        writeFile('vip.txt', splited)
+    }
+    
 } catch (err) {
     console.error(err);
 } 
